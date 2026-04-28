@@ -1,0 +1,228 @@
+Total allocated: 52856280 bytes (848989 objects)
+Total retained:  40 bytes (1 objects)
+
+allocated memory by gem
+-----------------------------------
+  52856280  other
+
+allocated memory by file
+-----------------------------------
+  52856280  app.rb
+
+allocated memory by location
+-----------------------------------
+  28000000  app.rb:14
+  23959160  app.rb:7
+    897120  app.rb:5
+
+allocated memory by class
+-----------------------------------
+  39959120  String
+  12897120  Array
+        40  Integer
+
+allocated objects by gem
+-----------------------------------
+    848989  other
+
+allocated objects by file
+-----------------------------------
+    848989  app.rb
+
+allocated objects by location
+-----------------------------------
+    550000  app.rb:14
+    298979  app.rb:7
+        10  app.rb:5
+
+allocated objects by class
+-----------------------------------
+    698978  String
+    150010  Array
+         1  Integer
+
+retained memory by gem
+-----------------------------------
+        40  other
+
+retained memory by file
+-----------------------------------
+        40  app.rb
+
+retained memory by location
+-----------------------------------
+        40  app.rb:7
+
+retained memory by class
+-----------------------------------
+        40  Integer
+
+retained objects by gem
+-----------------------------------
+         1  other
+
+retained objects by file
+-----------------------------------
+         1  app.rb
+
+retained objects by location
+-----------------------------------
+         1  app.rb:7
+
+retained objects by class
+-----------------------------------
+         1  Integer
+
+
+Allocated String Report
+-----------------------------------
+    100000  "hello"
+    100000  app.rb:14
+
+    100000  "l"
+    100000  app.rb:14
+
+     50000  "e"
+     50000  app.rb:14
+
+     50000  "ehllo"
+     50000  app.rb:14
+
+     50000  "h"
+     50000  app.rb:14
+
+     50000  "o"
+     50000  app.rb:14
+
+       136  "408"
+       136  app.rb:7
+
+       136  "user_408"
+       136  app.rb:7
+
+       136  "user_408user_408user_408user_408user_408user_408user_408user_408user_408user_408"
+       136  app.rb:7
+
+       129  "630"
+       129  app.rb:7
+
+       129  "user_630"
+       129  app.rb:7
+
+       129  "user_630user_630user_630user_630user_630user_630user_630user_630user_630user_630"
+       129  app.rb:7
+
+       126  "174"
+       126  app.rb:7
+
+       126  "656"
+       126  app.rb:7
+
+       126  "user_174"
+       126  app.rb:7
+
+       126  "user_174user_174user_174user_174user_174user_174user_174user_174user_174user_174"
+       126  app.rb:7
+
+       126  "user_656"
+       126  app.rb:7
+
+       126  "user_656user_656user_656user_656user_656user_656user_656user_656user_656user_656"
+       126  app.rb:7
+
+       125  "231"
+       125  app.rb:7
+
+       125  "472"
+       125  app.rb:7
+
+       125  "483"
+       125  app.rb:7
+
+       125  "user_231"
+       125  app.rb:7
+
+       125  "user_231user_231user_231user_231user_231user_231user_231user_231user_231user_231"
+       125  app.rb:7
+
+       125  "user_472"
+       125  app.rb:7
+
+       125  "user_472user_472user_472user_472user_472user_472user_472user_472user_472user_472"
+       125  app.rb:7
+
+       125  "user_483"
+       125  app.rb:7
+
+       125  "user_483user_483user_483user_483user_483user_483user_483user_483user_483user_483"
+       125  app.rb:7
+
+       124  "281"
+       124  app.rb:7
+
+       124  "952"
+       124  app.rb:7
+
+       124  "user_281"
+       124  app.rb:7
+
+       124  "user_281user_281user_281user_281user_281user_281user_281user_281user_281user_281"
+       124  app.rb:7
+
+       124  "user_952"
+       124  app.rb:7
+
+       124  "user_952user_952user_952user_952user_952user_952user_952user_952user_952user_952"
+       124  app.rb:7
+
+       123  "176"
+       123  app.rb:7
+
+       123  "283"
+       123  app.rb:7
+
+       123  "689"
+       123  app.rb:7
+
+       123  "927"
+       123  app.rb:7
+
+       123  "user_176"
+       123  app.rb:7
+
+       123  "user_176user_176user_176user_176user_176user_176user_176user_176user_176user_176"
+       123  app.rb:7
+
+       123  "user_283"
+       123  app.rb:7
+
+       123  "user_283user_283user_283user_283user_283user_283user_283user_283user_283user_283"
+       123  app.rb:7
+
+       123  "user_689"
+       123  app.rb:7
+
+       123  "user_689user_689user_689user_689user_689user_689user_689user_689user_689user_689"
+       123  app.rb:7
+
+       123  "user_927"
+       123  app.rb:7
+
+       123  "user_927user_927user_927user_927user_927user_927user_927user_927user_927user_927"
+       123  app.rb:7
+
+       122  "user_11user_11user_11user_11user_11user_11user_11user_11user_11user_11"
+       122  app.rb:7
+
+       122  "user_217user_217user_217user_217user_217user_217user_217user_217user_217user_217"
+       122  app.rb:7
+
+       122  "user_256user_256user_256user_256user_256user_256user_256user_256user_256user_256"
+       122  app.rb:7
+
+       122  "user_647user_647user_647user_647user_647user_647user_647user_647user_647user_647"
+       122  app.rb:7
+
+       122  "user_735user_735user_735user_735user_735user_735user_735user_735user_735user_735"
+       122  app.rb:7
+

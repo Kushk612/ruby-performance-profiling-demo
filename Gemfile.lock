@@ -1,0 +1,22 @@
+GEM
+  remote: https://rubygems.org/
+  specs:
+    base64 (0.3.0)
+    memory_profiler (1.1.0)
+    ostruct (0.6.3)
+    ruby-prof (2.0.4)
+      base64
+      ostruct
+    stackprof (0.2.28)
+
+PLATFORMS
+  ruby
+  x86_64-linux
+
+DEPENDENCIES
+  memory_profiler
+  ruby-prof
+  stackprof
+
+BUNDLED WITH
+   2.5.5

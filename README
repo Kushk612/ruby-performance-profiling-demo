@@ -1,0 +1,242 @@
+# Ruby Profiling Demo 🚀
+
+This project demonstrates how to analyze and optimize a Ruby application using different profiling tools:
+
+- Memory profiling with `memory_profiler`
+- CPU and object allocation profiling with `stackprof`
+- (Optional) Deep CPU profiling with `ruby-prof`
+
+---
+
+## 📌 Overview
+
+The application simulates both **memory-heavy** and **CPU-heavy** operations to showcase how profiling tools help identify performance bottlenecks.
+
+---
+
+## ⚙️ Tech Stack
+
+- Ruby (>= 3.0)
+- Bundler
+- Gems:
+  - `memory_profiler`
+  - `stackprof`
+  - `ruby-prof`
+
+---
+
+## 📂 Project Structure
+
+```
+ruby_profiling_demo/
+│── app.rb              # Main script with profiling examples
+│── Gemfile             # Dependencies
+│── Gemfile.lock
+│── memory_report.txt   # Output from memory_profiler
+│── tmp.dump            # StackProf output
+│── ruby_prof.txt       # RubyProf output (optional)
+```
+
+---
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
+
+```
+git clone <your-repo-url>
+cd ruby_profiling_demo
+```
+
+### 2. Install dependencies
+
+```
+bundle install
+```
+
+### 3. Run the application
+
+```
+bundle exec ruby app.rb
+```
+
+---
+
+## 🧠 Profiling Tools Explained
+
+### 🔹 Memory Profiler
+
+Tracks object allocations and memory usage.
+
+```ruby
+report = MemoryProfiler.report do
+  combined_method
+end
+
+report.pretty_print(to_file: 'memory_report.txt')
+```
+
+👉 Output: `memory_report.txt`
+
+---
+
+### 🔹 StackProf
+
+Sampling-based profiler for CPU, wall time, and object allocations.
+
+```ruby
+StackProf.run(mode: :cpu, out: 'tmp.dump') do
+  combined_method
+end
+```
+
+Analyze results:
+
+```
+stackprof tmp.dump
+```
+
+For web UI:
+
+```
+stackprof --webnav tmp.dump
+```
+
+## 🔹 StackProf (CPU, Wall, Object Profiling)
+
+StackProf is a sampling-based profiler used to analyze CPU usage, real-world latency, and object allocations.
+
+### ✅ Running StackProf in Different Modes
+
+```ruby
+require 'stackprof'
+
+# CPU Profiling
+StackProf.run(mode: :cpu, out: 'tmp_cpu.dump') do
+  combined_method
+end
+
+# Wall Time Profiling (real-world latency)
+StackProf.run(mode: :wall, out: 'tmp_wall.dump') do
+  combined_method
+end
+
+# Object Allocation Profiling
+StackProf.run(mode: :object, out: 'tmp_object.dump') do
+  combined_method
+end
+```
+
+---
+
+### 📊 Analyzing Results
+
+```bash
+stackprof tmp_cpu.dump
+stackprof tmp_wall.dump
+stackprof tmp_object.dump
+```
+
+---
+
+### 🌐 Web UI (Recommended)
+
+```bash
+stackprof --webnav tmp_cpu.dump
+stackprof --webnav tmp_wall.dump
+stackprof --webnav tmp_object.dump
+```
+
+Then open:
+
+```
+http://localhost:9292
+```
+
+---
+
+### 🧠 Understanding Each Mode
+
+| Mode      | Description                                         |
+| --------- | --------------------------------------------------- |
+| `:cpu`    | Measures CPU time spent in methods                  |
+| `:wall`   | Measures real-world elapsed time (includes waiting) |
+| `:object` | Tracks object allocations                           |
+
+---
+
+### 🔍 What to Expect in This Project
+
+- **CPU Mode** → High usage in string operations (`chars`, `sort`, `join`)
+- **Wall Mode** → Reflects overall execution time of combined workload
+- **Object Mode** → High allocations from string creation in `memory_heavy_method`
+
+---
+
+### ⚡ Key Insight
+
+Different modes highlight different bottlenecks:
+
+- CPU issues ≠ Memory issues
+- Object-heavy code may not always be CPU-heavy
+- Wall time gives the most realistic performance view
+
+Using all three together provides a complete performance analysis.
+
+---
+
+### 🔹 RubyProf (Optional)
+
+Provides detailed method-level profiling.
+
+```ruby
+result = RubyProf.profile do
+  combined_method
+end
+```
+
+---
+
+## 🔬 Example Workload
+
+The app includes:
+
+- `memory_heavy_method` → creates large number of objects
+- `cpu_heavy_method` → performs expensive string operations
+- `combined_method` → runs both to simulate real-world load
+
+---
+
+## 📊 Key Learnings
+
+- Identifying memory-heavy code paths using `memory_profiler`
+- Detecting CPU bottlenecks using `stackprof`
+- Understanding trade-offs between exact vs sampling profilers
+- Improving application performance through profiling insights
+
+---
+
+## ⚠️ Notes
+
+- Profiling tools can slow down execution; use them in development or staging environments.
+- `ruby-prof` may require native extensions and proper system setup.
+
+---
+
+## 🚀 Future Improvements
+
+- Integrate profiling into a Rails application
+- Add benchmarking comparisons before/after optimizations
+- Visualize profiling data using flamegraphs
+
+---
+
+## 🤝 Contributing
+
+Feel free to fork and experiment with additional profiling techniques.
+
+---
+
+## 📄 License
+
+MIT License
